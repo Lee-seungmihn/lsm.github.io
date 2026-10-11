@@ -52,8 +52,8 @@ const projects = [
 const otherExperience = [
   {
     title: 'Samsung Research 운영 퍼블리싱',
-    description: '장기 운영 과정에서 메인 비주얼과 콘텐츠를 수정하고, 날짜별 검수·전달본을 관리했습니다.',
-    tags: ['운영', '콘텐츠 수정', '검수 대응']
+    description: '메인 비주얼부터 News·Blog·Event·Gallery·뉴스레터까지 다양한 콘텐츠 화면을 장기 운영했습니다.',
+    tags: ['장기 운영', '콘텐츠 개편', '행사 페이지', 'QA·전달']
   },
   {
     title: 'NH농협은행 CUNI',
@@ -61,9 +61,14 @@ const otherExperience = [
     tags: ['다페이지 UI', '테마 대응', '관리자 UI']
   },
   {
+    title: '삼성증권 업무 시스템',
+    description: 'IB Front와 VOC·VOE 관련 업무 화면을 퍼블리싱하고, 화면별 수정과 검수 내용을 반복 반영했습니다.',
+    tags: ['IB Front', 'VOC·VOE', '업무 UI', 'QA 대응']
+  },
+  {
     title: '화동양행 옥션 리뉴얼',
-    description: '옥션 서비스와 관리자 화면의 목록·상세·검색·팝업 UI를 작업했습니다.',
-    tags: ['목록·상세', '검색 폼', '팝업']
+    description: '옥션 서비스의 목록·상세·검색·팝업 UI를 구성하고 라이브 옥션 추가 화면과 인터랙션을 작업했습니다.',
+    tags: ['서비스 리뉴얼', '라이브 옥션', '검색·팝업', '인터랙션']
   },
   {
     title: '골든듀 공식 웹사이트',
@@ -72,8 +77,8 @@ const otherExperience = [
   },
   {
     title: '홈플러스 웹사이트 운영',
-    description: '공식 홈페이지, 문화센터, 익스프레스, 통웹진 등 4개 서비스의 유지보수를 담당하고, PC·Mobile 화면의 폰트 변경과 UI 보정 작업을 진행했습니다.',
-    tags: ['4개 서비스 운영', 'PC·Mobile', '유지보수']
+    description: '공식 홈페이지, 문화센터, 익스프레스, 통웹진 등 4개 서비스를 유지보수하고 TeacherPlus 화면도 개선했습니다.',
+    tags: ['4개 서비스 운영', 'PC·Mobile', '폰트 변경', 'LNB 개선']
   },
   {
     title: '이북5도위원회 웹사이트',
@@ -84,6 +89,21 @@ const otherExperience = [
     title: 'ISOM 한국본부 웹사이트',
     description: '소개·교수진·커리큘럼·FAQ·교육상담 등 전체 사이트의 다단계 콘텐츠 화면을 퍼블리싱했습니다.',
     tags: ['사이트 구축', '탭 UI', '콘텐츠 페이지']
+  },
+  {
+    title: '공공기관 웹 UI 시안',
+    description: '서로 다른 구조의 Type A·B 화면을 HTML과 CSS로 구현하고 비교·검토할 수 있는 퍼블리싱 시안을 제작했습니다.',
+    tags: ['UI 프로토타입', 'Type A·B', 'HTML·CSS', '시안 구현']
+  },
+  {
+    title: 'ORP 업무 플랫폼',
+    description: '사용자 화면과 관리자, 튜토리얼, 결과 보고서 등 목적이 다른 업무 화면의 퍼블리싱과 QA에 참여했습니다.',
+    tags: ['Front·Admin', 'Tutorial', 'Report UI', 'QA']
+  },
+  {
+    title: '교육·기관 웹사이트 운영',
+    description: '순복음헤나셀신학원과 기독교대한하나님의성회 등 교육·기관 사이트의 콘텐츠 추가와 유지보수를 진행했습니다.',
+    tags: ['콘텐츠 추가', '기관 웹사이트', '운영', '유지보수']
   }
 ];
 
